@@ -6,6 +6,8 @@ Point it at one agent repository or workflow design. Get an evidence-backed revi
 
 It is useful before a startup connects an agent to patient data, exposes an MCP tool, or prepares for a technical review with a healthcare customer. It reviews the supplied evidence; it does not certify HIPAA compliance, replace an independent security audit, or enforce permissions at runtime.
 
+[Read an example review](examples/static-review-report.md): a fresh agent found source-supported gaps, kept missing evidence unknown, and wrote 17 proposed tests for the fictional sample. No application, EHR, or model API was run during that review.
+
 ## Install in Claude Code
 
 ```text
