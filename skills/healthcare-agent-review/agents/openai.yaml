@@ -1,0 +1,4 @@
+interface:
+  display_name: "Healthcare Agent Review"
+  short_description: "Review agent access boundaries and missing evidence"
+  default_prompt: "Use $healthcare-agent-review to review this healthcare AI workflow and write an evidence-backed access review."

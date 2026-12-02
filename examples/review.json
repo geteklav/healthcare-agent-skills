@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "workflow": {"name":"Fictional scheduling assistant","environment":"synthetic","data_categories":["fabricated appointment metadata"],"capabilities":["read","export"]},
+  "scope": {"files_reviewed":["examples/synthetic-agent/app.py","examples/synthetic-agent/design.md"],"tests_run":[],"limitations":["Illustrative static review; no runtime, EHR, model or external service connected."]},
+  "checks": {
+    "user_binding": {"state":"gap","evidence":[{"path":"examples/synthetic-agent/app.py","start_line":13,"end_line":17,"observation":"The handler selects a user_id from tool arguments rather than retaining the trusted caller's user context."}],"next_step":"Preserve trusted user context and test that an argument cannot switch the actor."},
+    "patient_scope": {"state":"gap","evidence":[{"path":"examples/synthetic-agent/app.py","start_line":15,"end_line":17,"observation":"The requested patient is looked up without using the user-to-patient assignments."}],"next_step":"Enforce the authorized patient relationship before the lookup; test two fabricated users."},
+    "sensitive_logging": {"state":"gap","evidence":[{"path":"examples/synthetic-agent/app.py","start_line":17,"end_line":18,"observation":"The handler prints the complete fabricated record to an agent trace."}],"next_step":"Log minimal event metadata and inspect synthetic canary output."}
+  }
+}

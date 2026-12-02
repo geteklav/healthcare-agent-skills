@@ -1,0 +1,6 @@
+{
+  "name": "geteklav",
+  "description": "Open-source healthcare AI agent review skills from Eklav",
+  "owner": {"name": "Eklav", "url": "https://geteklav.com"},
+  "plugins": [{"name": "healthcare-agent-review", "source": "./", "description": "Evidence-backed healthcare AI agent access reviews and synthetic test plans.", "license": "MIT"}]
+}

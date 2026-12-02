@@ -1,0 +1,8 @@
+{
+  "name": "healthcare-agent-review",
+  "version": "0.1.0",
+  "description": "Review healthcare agent access boundaries, approval policy and missing evidence without EHR credentials.",
+  "author": {"name": "Eklav", "url": "https://geteklav.com"},
+  "homepage": "https://github.com/geteklav/healthcare-agent-skills",
+  "license": "MIT"
+}
