@@ -1,4 +1,4 @@
-# Healthcare Agent Review
+# Healthcare Agent Review Skill
 
 A free, open-source skill for reviewing **what a healthcare AI agent can access or do, on whose behalf, and what evidence supports the limits**.
 
